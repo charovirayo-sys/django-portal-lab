@@ -1,0 +1,96 @@
+/* Reset & Base Typography */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f3f6fa;
+    color: #1e293b;
+}
+
+/* Shared Layout Container */
+.container {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header & Navigation */
+.site-header {
+    background-color: #0f294a;
+    color: #ffffff;
+    padding: 16px 0;
+    border-bottom: 3px solid #2563eb;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.brand {
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus {
+    background-color: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+}
+
+/* Main Content Area */
+.main-content {
+    padding: 32px 20px;
+    min-height: calc(100vh - 140px);
+}
+
+/* Cards & Content Sections */
+.card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(15, 41, 74, 0.06);
+}
+
+.card h1,
+.card h2 {
+    color: #0f294a;
+    margin-bottom: 12px;
+}
+
+.card p + p {
+    margin-top: 10px;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #0f172a;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 16px 0;
+    font-size: 0.9rem;
+}
